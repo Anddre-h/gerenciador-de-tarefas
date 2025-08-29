@@ -1,0 +1,12 @@
+bin/
+obj/
+*.db-shm
+*.db-wal
+*.user
+*.swp
+.vs/
+.idea/
+*.suo
+*.userprefs
+*.DS_Store
+launchSettings.json
